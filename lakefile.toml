@@ -1,0 +1,6 @@
+name = "doubao-nobel-joyce-carol-oates-american-fiction-short-story-literature-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
